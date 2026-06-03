@@ -10,7 +10,7 @@ export function Projects() {
       description:
         "This project is a professional recruitment and networking platform designed to seamlessly connect sports clubs, trainers, and coaches with global job opportunities. It serves as a dedicated hub within the sports industry, empowering clubs to discover top-tier talent and professionals to advance their careers through a highly intuitive user experience. The frontend is architected with Next.js, React, and Tailwind CSS, integrating Radix UI to deliver an accessible, performant, and responsive interface enriched by fluid micro-animations using Framer Motion. Under the hood, the application leverages a robust GraphQL architecture, utilizing React Query for optimized data fetching and caching, paired with Zustand for streamlined global state management. Furthermore, it incorporates real-time capabilities via Socket.io and features comprehensive internationalization (i18n) to cater to a diverse, worldwide audience. This project highlights my proficiency in building sophisticated, enterprise-grade frontend ecosystems that prioritize both exceptional developer experience and premium, user-centric design.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/sticktransfer-landing.jpg",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/stick-transfer-landing.jpg?updatedAt=1780475305594",
       technologies: [
         "TypeScript",
         "React",
