@@ -6,6 +6,25 @@ import { motion } from "motion/react";
 export function Projects() {
   const projects = [
     {
+      title: "Stick Xpeditions",
+      description:
+        "This project is a marketing landing page for Stick Xpeditions, connecting field hockey clubs and teams across Belgium and Argentina through international tours, camps, and cultural exchange programs. Its core objective is lead conversion — turning club and team inquiries into booked tour packages through a clear, mobile-first contact flow. The frontend is built with Next.js (App Router), React, and TypeScript, styled with Tailwind CSS v4 and shadcn/ui components for a polished, accessible interface. The site ships a custom-built i18n system supporting Spanish, French, and English, letting content adapt to visitors across regions without external translation libraries. A hand-built photo gallery with a modal carousel (keyboard navigation, category badges) and a serverless contact form integration via Resend — complete with spam-guard honeypot logic — round out the user-facing features. This project showcases my ability to deliver a production-ready, multi-language marketing site with tight attention to conversion-focused UX and lean, dependency-conscious frontend architecture.",
+      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/stick-xpeditions.jpg",
+      technologies: [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "pnpm",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "i18n",
+        "Vercel",
+        "Resend",
+      ],
+      liveUrl: "https://stick-xpeditions.vercel.app/",
+      githubUrl: "https://github.com/Fpaganoni/Stick-Xpeditions",
+    },
+    {
       title: "Sick Transfer",
       description:
         "This project is a professional recruitment and networking platform designed to seamlessly connect sports clubs, trainers, and coaches with global job opportunities. It serves as a dedicated hub within the sports industry, empowering clubs to discover top-tier talent and professionals to advance their careers through a highly intuitive user experience. The frontend is architected with Next.js, React, and Tailwind CSS, integrating Radix UI to deliver an accessible, performant, and responsive interface enriched by fluid micro-animations using Framer Motion. Under the hood, the application leverages a robust GraphQL architecture, utilizing React Query for optimized data fetching and caching, paired with Zustand for streamlined global state management. Furthermore, it incorporates real-time capabilities via Socket.io and features comprehensive internationalization (i18n) to cater to a diverse, worldwide audience. This project highlights my proficiency in building sophisticated, enterprise-grade frontend ecosystems that prioritize both exceptional developer experience and premium, user-centric design.",
