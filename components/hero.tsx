@@ -70,8 +70,8 @@ export function Hero() {
                   className="cursor-pointer text-md hover:-translate-y-1 transition-transform duration-300"
                 >
                   <a
-                    href="/cv/Franco-Paganoni-Fullstack-Developer.pdf"
-                    download="Franco-Paganoni-Fullstack-Developer.pdf"
+                    href="/cv/Franco_Paganoni_Fullstack_Developer.pdf"
+                    download="Franco_Paganoni_Fullstack_Developer.pdf"
                   >
                     <Download className="h-5 w-5" />
                     Download CV
