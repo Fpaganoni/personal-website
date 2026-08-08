@@ -6,6 +6,27 @@ import { motion } from "motion/react";
 export function Projects() {
   const projects = [
     {
+      title: "Aurum",
+      description:
+        "Aurum is a wealth management SaaS with a Spanish-language marketing site and authenticated dashboard, built to showcase a polished, animation-rich financial product. The landing page combines a pinned, scroll-scrubbed 3D hero (react-three-fiber/drei, GSAP, Lenis smooth scroll) with a dollar-sign particle morph, alongside integration, security, and pricing sections. The dashboard renders net worth tracking, income/expense charts (Recharts), asset cards, and quick stats, plus an AI Advisor chat widget (currently mocked, structured for a real LLM swap). Built with Next.js 16 App Router, React 19, and TypeScript, styled with Tailwind CSS v4 and shadcn/ui (new-york style) on CSS-variable/oklch design tokens with dark mode. Locale-aware routing (`app/[locale]/`) is powered by next-intl for Spanish/English support. This project demonstrates my ability to blend high-craft frontend motion/3D work with a data-dense dashboard UI on a lean, mocked-data architecture.",
+      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/Finance-app.jpg",
+      technologies: [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "pnpm",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "next-intl",
+        "React Three Fiber",
+        "GSAP",
+        "Recharts",
+        "Vercel",
+      ],
+      liveUrl: "https://finance-ai-app-steel.vercel.app/en",
+      githubUrl: "https://github.com/Fpaganoni/Finance-AI-app",
+    },
+    {
       title: "Stick Xpeditions",
       description:
         "This project is a marketing landing page for Stick Xpeditions, connecting field hockey clubs and teams across Belgium and Argentina through international tours, camps, and cultural exchange programs. Its core objective is lead conversion — turning club and team inquiries into booked tour packages through a clear, mobile-first contact flow. The frontend is built with Next.js (App Router), React, and TypeScript, styled with Tailwind CSS v4 and shadcn/ui components for a polished, accessible interface. The site ships a custom-built i18n system supporting Spanish, French, and English, letting content adapt to visitors across regions without external translation libraries. A hand-built photo gallery with a modal carousel (keyboard navigation, category badges) and a serverless contact form integration via Resend — complete with spam-guard honeypot logic — round out the user-facing features. This project showcases my ability to deliver a production-ready, multi-language marketing site with tight attention to conversion-focused UX and lean, dependency-conscious frontend architecture.",
