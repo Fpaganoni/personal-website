@@ -76,7 +76,7 @@ export function Footer() {
         <div className="border-t mt-8 pt-8 text-center text-muted-foreground">
           <p className="flex items-center justify-center gap-2">
             Made with <Heart className="h-4 w-4 text-red-500" /> by Franco
-            Paganoni © 2025
+            Paganoni © 2026
           </p>
         </div>
       </div>

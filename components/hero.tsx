@@ -11,7 +11,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden"
+      className="pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden lg:min-h-screen flex items-center"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-12">

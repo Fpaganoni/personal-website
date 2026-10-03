@@ -60,7 +60,7 @@ export function About() {
               <p>
                 I've always been super curious about how tech works. I started
                 out building simple websites, but soon found my real passion was
-                full-stack development—creating robust, real-world solutions.
+                full-stack development, creating robust, real-world solutions.
                 That's why I specialize in React and TypeScript; they're the
                 tools that help me build things efficiently.
               </p>
