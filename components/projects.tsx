@@ -138,7 +138,7 @@ export function Projects() {
         "Radix UI",
         "Chart.js",
       ],
-      liveUrl: "https://www.cryptomate.website",
+      liveUrl: "https://cryptomateweb.vercel.app/",
       githubUrl: "https://github.com/Fpaganoni/crypto-mate",
     },
     {
