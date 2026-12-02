@@ -53,7 +53,7 @@ export function Contact() {
   };
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFormData({
       ...formData,
@@ -65,8 +65,8 @@ export function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "franco.paganoni1@gmail.com",
-      href: "mailto:franco.paganoni1@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about...",
+      value: "francopaganoni.fullstack@gmail.com",
+      href: "mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about...",
     },
     {
       icon: Phone,
@@ -77,8 +77,8 @@ export function Contact() {
     {
       icon: MapPin,
       title: "Location",
-      value: "Hasselt, Belgium ",
-      href: "https://maps.google.com/?q=Hasselt, Belgium",
+      value: "Ans, Belgium ",
+      href: "https://maps.google.com/?q=Ans, Belgium",
     },
   ];
 
