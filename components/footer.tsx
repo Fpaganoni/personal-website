@@ -37,7 +37,7 @@ export function Footer() {
                 <FaLinkedin className="size-5 text-background dark:text-foreground" />
               </a>
               <a
-                href="mailto:franco.paganoni1@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
+                href="mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
                 className="inline-flex items-center cursor-pointer bg-primary text-primary-foreground hover:bg-primary/90 p-1.5 rounded-md dark:bg-transparent hover:-translate-y-1 hover:-rotate-20 transition-transform duration-300"
               >
                 <Mail className="size-5 text-background dark:text-foreground" />

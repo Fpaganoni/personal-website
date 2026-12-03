@@ -21,7 +21,7 @@ export async function POST(request: Request) {
     // 2. Define email options
     const mailOptions = {
       from: process.env.EMAIL_USER,
-      to: "franco.paganoni1@gmail.com",
+      to: "francopaganoni.fullstack@gmail.com",
       subject: `Nuevo mensaje de ${name}`,
       html: `
         <h3>Información de contacto:</h3>
@@ -39,13 +39,13 @@ export async function POST(request: Request) {
 
     return NextResponse.json(
       { message: "Email enviado exitosamente!" },
-      { status: 200 }
+      { status: 200 },
     );
   } catch (error) {
     console.error("Error al enviar el email:", error);
     return NextResponse.json(
       { message: "Error al enviar el email." },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }

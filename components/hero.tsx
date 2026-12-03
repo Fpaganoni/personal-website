@@ -54,7 +54,7 @@ export function Hero() {
                   asChild
                   className="cursor-pointer text-md hover:-translate-y-1 transition-transform duration-300"
                 >
-                  <a href="mailto:franco.paganoni1@gmail.com">
+                  <a href="mailto:francopaganoni.fullstack@gmail.com">
                     <Mail className="h-5 w-5" />
                     Contact me
                   </a>
@@ -123,7 +123,7 @@ export function Hero() {
                   className="cursor-pointer hover:-translate-y-1 transition-transform duration-300"
                 >
                   <a
-                    href="mailto:franco.paganoni1@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
+                    href="mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
                     className="inline-block p-3 hover:bg-gray-100 rounded-md transition-colors cursor-pointer"
                   >
                     <HiMail className="size-6" />
