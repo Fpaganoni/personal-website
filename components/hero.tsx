@@ -1,7 +1,7 @@
 "use client";
 
 import { Mail, Download } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
@@ -117,6 +117,26 @@ export function Hero() {
                 initial={{ opacity: 0, transform: "translateX(350px)" }}
                 whileInView={{ opacity: 1, transform: "translateX(0px)" }}
                 transition={{ duration: 0.9, ease: "easeInOut", delay: 0.7 }}
+              >
+                <Button
+                  asChild
+                  className="cursor-pointer hover:-translate-y-1 transition-transform duration-300"
+                >
+                  <a
+                    href="https://www.instagram.com/francopaganonifullstack"
+                    className="inline-block p-3 hover:bg-gray-100 rounded-md transition-colors cursor-pointer"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                  >
+                    <FaInstagram className="size-5" />
+                  </a>
+                </Button>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, transform: "translateX(375px)" }}
+                whileInView={{ opacity: 1, transform: "translateX(0px)" }}
+                transition={{ duration: 0.9, ease: "easeInOut", delay: 0.8 }}
               >
                 <Button
                   asChild

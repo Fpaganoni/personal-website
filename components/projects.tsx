@@ -9,7 +9,8 @@ export function Projects() {
       title: "Sick Transfer",
       description:
         "This project is a professional recruitment and networking platform designed to seamlessly connect sports clubs, trainers, and coaches with global job opportunities. It serves as a dedicated hub within the sports industry, empowering clubs to discover top-tier talent and professionals to advance their careers through a highly intuitive user experience. The frontend is architected with Next.js, React, and Tailwind CSS, integrating Radix UI to deliver an accessible, performant, and responsive interface enriched by fluid micro-animations using Framer Motion. Under the hood, the application leverages a robust GraphQL architecture, utilizing React Query for optimized data fetching and caching, paired with Zustand for streamlined global state management. Furthermore, it incorporates real-time capabilities via Socket.io and features comprehensive internationalization (i18n) to cater to a diverse, worldwide audience. This project highlights my proficiency in building sophisticated, enterprise-grade frontend ecosystems that prioritize both exceptional developer experience and premium, user-centric design.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/stick_transfer.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/www.sticktransfer.com_.png",
       technologies: [
         "TypeScript",
         "React",
@@ -25,14 +26,15 @@ export function Projects() {
         "i18n/Next-intl",
         "Socket.io",
       ],
-      liveUrl: "https://stick-transfer.vercel.app/",
+      liveUrl: "https://sticktransfer.com/",
       githubUrl: "https://github.com/Fpaganoni/stick-transfer",
     },
     {
       title: "Stick Xpeditions",
       description:
         "This project is a marketing landing page for Stick Xpeditions, connecting field hockey clubs and teams across Belgium and Argentina through international tours, camps, and cultural exchange programs. Its core objective is lead conversion — turning club and team inquiries into booked tour packages through a clear, mobile-first contact flow. The frontend is built with Next.js (App Router), React, and TypeScript, styled with Tailwind CSS v4 and shadcn/ui components for a polished, accessible interface. The site ships a custom-built i18n system supporting Spanish, French, and English, letting content adapt to visitors across regions without external translation libraries. A hand-built photo gallery with a modal carousel (keyboard navigation, category badges) and a serverless contact form integration via Resend — complete with spam-guard honeypot logic — round out the user-facing features. This project showcases my ability to deliver a production-ready, multi-language marketing site with tight attention to conversion-focused UX and lean, dependency-conscious frontend architecture.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/stick_xpeditions.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/www.stickxpeditions.com_.png",
       technologies: [
         "TypeScript",
         "React",
@@ -51,7 +53,8 @@ export function Projects() {
       title: "Aurum",
       description:
         "Aurum is a wealth management SaaS with a Spanish-language marketing site and authenticated dashboard, built to showcase a polished, animation-rich financial product. The landing page combines a pinned, scroll-scrubbed 3D hero (react-three-fiber/drei, GSAP, Lenis smooth scroll) with a dollar-sign particle morph, alongside integration, security, and pricing sections. The dashboard renders net worth tracking, income/expense charts (Recharts), asset cards, and quick stats, plus an AI Advisor chat widget (currently mocked, structured for a real LLM swap). Built with Next.js 16 App Router, React 19, and TypeScript, styled with Tailwind CSS v4 and shadcn/ui (new-york style) on CSS-variable/oklch design tokens with dark mode. Locale-aware routing (`app/[locale]/`) is powered by next-intl for Spanish/English support. This project demonstrates my ability to blend high-craft frontend motion/3D work with a data-dense dashboard UI on a lean, mocked-data architecture.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/Finance-app.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/finance-ai-app-steel.vercel.app_en.png",
       technologies: [
         "TypeScript",
         "React",
@@ -72,8 +75,7 @@ export function Projects() {
       title: "Modern E-commerce Trendify Store",
       description:
         "This project is a comprehensive full-stack e-commerce platform that handles everything from product display to order fulfillment. It features a fully functional shopping cart, secure payment integration, and an inventory management system. The user interface, built with Next.js, React and Tailwind CSS, ensures a modern and responsive experience. On the backend, Node.js and WordPress as a serverless, provide robust performance, while PostgreSQL ensures reliable data persistence. TypeScript adds static type safety across both the frontend and backend, improving maintainability and scalability.",
-      image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/modern-e-commerce.jpg?updatedAt=1762156800695",
+      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/modern-e-commerce.jpg",
       technologies: [
         "TypeScript",
         "React",
@@ -93,7 +95,7 @@ export function Projects() {
       description:
         "This project is a modern, high-performance landing page designed for a personal trainer to showcase their services, credentials, and coaching methodology. Built with Next.js and React, the platform offers a seamless and responsive user experience across all devices. The interface features sleek, dynamic scroll animations powered by Framer Motion, while Tailwind CSS provides a clean and highly scalable design system. The application emphasizes accessibility and fast load times, seamlessly connecting potential clients through direct WhatsApp integration. TypeScript is utilized throughout the codebase to ensure robust type safety and maintainability.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/personal-trainer-web.jpg",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/personal-trainer-web-ruddy.vercel.app_.png",
       technologies: [
         "React",
         "Next.js",
@@ -109,7 +111,8 @@ export function Projects() {
       title: "Tattoo Studio Landing Page",
       description:
         "The Tattoo Booking System is a full-stack web application for managing appointments in tattoo studios. It allows clients to register and autonomously manage their appointments. The project is built with React.js on the frontend, and a backend with Node.js, Express, and TypeScript, connected to a PostgreSQL database. This system demonstrates my ability to develop a complete and efficient software architecture.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/tattoWeb.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/tattoo-website-six.vercel.app_.png",
       technologies: [
         "React",
         "Axios",
@@ -126,7 +129,8 @@ export function Projects() {
       title: "Crypto Mate Website",
       description:
         "CryptoMate is a modern, responsive landing page for a community-driven Solana meme token. Built with Next.js (app router) and TypeScript, it features accessible Radix UI components, dark-mode, and interactive tokenomics charts. The design emphasizes user engagement and clarity, showcasing the token's unique features and community focus.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/cryptomate.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/cryptomateweb.vercel.app_.png",
       technologies: [
         "HTML5",
         "CSS3",
@@ -145,7 +149,8 @@ export function Projects() {
       title: "E-commerce Platform",
       description:
         "This is a comprehensive full-stack e-commerce platform that handles everything from product display to order fulfillment. Built with modern technologies like Next.js and Node.js, it includes a fully functional shopping cart, secure payment integration, and a powerful inventory management system. The user interface is crafted with React and Tailwind CSS to be both elegant and responsive, ensuring a smooth experience for both customers and administrators.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/e-commerce.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/e-commerce-xi-ten-67.vercel.app_home.png",
       technologies: [
         "TypeScript",
         "React",
@@ -163,7 +168,7 @@ export function Projects() {
       description:
         "Loopstudios Landing Page — A modern and responsive landing page created for a Frontend Mentor challenge. Built with HTML5, CSS3, Flexbox, and Grid, it showcases strong front-end development and responsive design skills, featuring adaptive images, smooth animations, and a consistent design system for optimal user experience.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/loopstudios-website.jpg?updatedAt=1762163396609",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/fpaganoni.github.io_Loopstudios-website_.png",
       technologies: [
         "HTML5",
         "CSS3",
@@ -180,7 +185,7 @@ export function Projects() {
       description:
         "Full frontend development of an e-commerce product page. This project emphasizes pixel-perfect design and adaptability across multiple devices. I utilized HTML and CSS for structure and styling (adopting a mobile-first approach), along with vanilla JavaScript to implement the product image carousel and manage core UI interactions.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/room-home.jpg?updatedAt=1760969145923",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/room-homepage-five-alpha.vercel.app_.png",
       technologies: ["HTML5", "CSS3", "JavaScript"],
       liveUrl: "https://room-homepage-five-alpha.vercel.app/",
       githubUrl: "https://github.com/Fpaganoni/Room-homepage",
@@ -190,7 +195,7 @@ export function Projects() {
       description:
         "This is a responsive NFT preview card built using HTML, CSS and JavaScript as part of a frontend learning challenge. It features a clean, modern design showcasing an NFT with hover and 3D effects, mobile responsiveness ",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/nft-responsive-card.png?updatedAt=1755261496833",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/nft-responsive-card.vercel.app_.png",
       technologies: ["HTML", "CSS", "JavaScript"],
       liveUrl: "https://nft-responsive-card.vercel.app/",
       githubUrl: "https://github.com/Fpaganoni/NFT-responsive-card",
@@ -200,7 +205,7 @@ export function Projects() {
       description:
         "Incident Management Application This repository contains a modern and comprehensive web application for managing and resolving incidents. Created by a team of developers to optimize the support workflow, this tool allows users to report problems and enables support agents to efficiently manage, assign, and track them.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/solvex-front_eieO9IEXh?updatedAt=1755702844913",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/solvex-front-iota.vercel.app_.png",
       technologies: [
         "React",
         "Tailwind CSS",
@@ -215,7 +220,8 @@ export function Projects() {
       title: "Clipboard Landing Page",
       description:
         "Modern landing page responsive that highlights clean visuals and a simple UX—perfect demo or template. Built with HTML5 and CSS3, it features a mobile-first design, Flexbox layout, and adaptive images for optimal viewing across devices.",
-      image: "https://ik.imagekit.io/p2ho5d9bi/Portfolio/clipboard.jpg",
+      image:
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/fpaganoni.github.io_Clipboard-landing-page-master_.png",
       technologies: [
         "HTML5",
         "CSS3",
@@ -231,7 +237,7 @@ export function Projects() {
       description:
         "This is a responsive insurance company landing page built as a Frontend Mentor challenge. The project demonstrates modern web development practices with Mobile-first Responsive Design, Semantic HTML5, CSS Custom Properties, Flexbox Layout, Professional Design, Complete Navigation, Feature Highlights.",
       image:
-        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/insure-landing-page-index.html.png?updatedAt=1756213285417",
+        "https://ik.imagekit.io/p2ho5d9bi/Portfolio/fpaganoni.github.io_Insure-landing-page_.png",
       technologies: [
         "HTML5",
         "CSS3",

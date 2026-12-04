@@ -1,5 +1,5 @@
 import { Mail, Heart } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Link from "next/link";
 
 export function Footer() {
@@ -35,6 +35,15 @@ export function Footer() {
                 target="_blank"
               >
                 <FaLinkedin className="size-5 text-background dark:text-foreground" />
+              </a>
+              <a
+                className="inline-flex items-center cursor-pointer bg-primary text-primary-foreground hover:bg-primary/90 p-1.5 rounded-md dark:bg-transparent hover:-translate-y-1 hover:-rotate-20 transition-transform duration-300"
+                href="https://www.instagram.com/francopaganonifullstack"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <FaInstagram className="size-5 text-background dark:text-foreground" />
               </a>
               <a
                 href="mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
