@@ -5,17 +5,21 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeSwitch } from "./theme/theme-switch";
+import { LanguageSwitch } from "./language-switch";
 import { motion } from "motion/react";
+import { useLanguage } from "@/contexts/language-context";
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { t } = useLanguage();
+  const copy = t.header;
 
   const navItems = [
-    { href: "#home", label: "Home" },
-    { href: "#about", label: "About" },
-    { href: "#projects", label: "Projects" },
-    { href: "#skills", label: "Skills" },
-    { href: "#contact", label: "Contact" },
+    { href: "#home", label: copy.nav.home },
+    { href: "#about", label: copy.nav.about },
+    { href: "#projects", label: copy.nav.projects },
+    { href: "#skills", label: copy.nav.skills },
+    { href: "#contact", label: copy.nav.contact },
   ];
 
   return (
@@ -39,12 +43,15 @@ export function Header() {
             href="#home"
             className="text-2xl font-bold text-primary hover:scale-105 transition-scale duration-300"
           >
-            Portfolio
+            {copy.brand}
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
-            <ThemeSwitch />
+          <nav className="hidden md:flex items-center space-x-8">
+            <div className="flex items-center gap-2">
+              <ThemeSwitch />
+              <LanguageSwitch />
+            </div>
             {navItems.map((item) => (
               <Link
                 key={item.href}
@@ -62,6 +69,8 @@ export function Header() {
             size="icon"
             className="md:hidden"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? copy.closeMenu : copy.openMenu}
+            aria-expanded={isMenuOpen}
           >
             {isMenuOpen ? (
               <X className="h-6 w-6" />
@@ -74,7 +83,10 @@ export function Header() {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <nav className="md:hidden py-4 border-t">
-            <ThemeSwitch />
+            <div className="flex items-center justify-between">
+              <ThemeSwitch />
+              <LanguageSwitch />
+            </div>
             {navItems.map((item) => (
               <Link
                 key={item.href}

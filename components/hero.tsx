@@ -6,8 +6,14 @@ import { HiMail } from "react-icons/hi";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { motion } from "motion/react";
+import { useLanguage } from "@/contexts/language-context";
+import { CONTACT_EMAIL, buildInquiryMailto } from "@/lib/contact";
 
 export function Hero() {
+  const { t } = useLanguage();
+  const copy = t.hero;
+  const inquiryMailto = buildInquiryMailto(copy.emailSubject, copy.emailBody);
+
   return (
     <section
       id="home"
@@ -22,7 +28,7 @@ export function Hero() {
               transition={{ duration: 0.8, ease: "easeInOut" }}
               className="text-4xl md:text-6xl font-bold mb-6"
             >
-              Hello there, I'm{" "}
+              {copy.greeting}{" "}
               <span className="text-primary">Franco Paganoni</span>
             </motion.h1>
             <motion.p
@@ -31,7 +37,7 @@ export function Hero() {
               transition={{ duration: 0.8, ease: "easeInOut", delay: 0.1 }}
               className="text-xl md:text-2xl text-muted-foreground mb-8"
             >
-              Full Stack Developer
+              {copy.role}
             </motion.p>
             <motion.p
               initial={{ opacity: 0, transform: "translateY(-50px)" }}
@@ -39,9 +45,7 @@ export function Hero() {
               transition={{ duration: 0.8, ease: "easeInOut", delay: 0.2 }}
               className="text-lg text-muted-foreground mb-8 max-w-2xl"
             >
-              I create exceptional digital experiences by combining clean code
-              with intuitive design. Specializing in React, TypeScript, Next.js,
-              and modern technologies.
+              {copy.description}
             </motion.p>
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center md:justify-start mb-8">
@@ -54,9 +58,9 @@ export function Hero() {
                   asChild
                   className="cursor-pointer text-md hover:-translate-y-1 transition-transform duration-300"
                 >
-                  <a href="mailto:francopaganoni.fullstack@gmail.com">
+                  <a href={`mailto:${CONTACT_EMAIL}`}>
                     <Mail className="h-5 w-5" />
-                    Contact me
+                    {copy.contactMe}
                   </a>
                 </Button>
               </motion.div>
@@ -74,7 +78,7 @@ export function Hero() {
                     download="Franco_Paganoni_Fullstack_Developer.pdf"
                   >
                     <Download className="h-5 w-5" />
-                    Download CV
+                    {copy.downloadCv}
                   </a>
                 </Button>
               </motion.div>
@@ -143,8 +147,9 @@ export function Hero() {
                   className="cursor-pointer hover:-translate-y-1 transition-transform duration-300"
                 >
                   <a
-                    href="mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about..."
+                    href={inquiryMailto}
                     className="inline-block p-3 hover:bg-gray-100 rounded-md transition-colors cursor-pointer"
+                    aria-label={copy.sendEmail}
                   >
                     <HiMail className="size-6" />
                   </a>
@@ -163,7 +168,7 @@ export function Hero() {
               >
                 <Image
                   src="https://ik.imagekit.io/p2ho5d9bi/Portfolio/definitive-profile.jpg"
-                  alt="Profile photo"
+                  alt={copy.profileAlt}
                   width={320}
                   height={320}
                   className="w-full h-full object-cover"

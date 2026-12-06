@@ -3,30 +3,17 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Code, Palette, Zap, Users } from "lucide-react";
 import { motion } from "motion/react";
+import { useLanguage } from "@/contexts/language-context";
 
 export function About() {
+  const { t } = useLanguage();
+  const copy = t.about;
+
   const features = [
-    {
-      icon: Code,
-      title: "Full Stack Development",
-      description: "Frontend and backend experience with modern technologies",
-    },
-    {
-      icon: Palette,
-      title: "UI/UX Design",
-      description:
-        "Creating intuitive interfaces and exceptional user experiences",
-    },
-    {
-      icon: Zap,
-      title: "Performance",
-      description: "Optimizing applications for maximum speed and efficiency",
-    },
-    {
-      icon: Users,
-      title: "Collaboration",
-      description: "Effective work in agile teams and clear communication",
-    },
+    { icon: Code, ...copy.features.fullStack },
+    { icon: Palette, ...copy.features.design },
+    { icon: Zap, ...copy.features.performance },
+    { icon: Users, ...copy.features.collaboration },
   ];
 
   const delay = 0.2;
@@ -40,12 +27,9 @@ export function About() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-center mb-16 "
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">About me</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">{copy.title}</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            I am a Full Stack Developer specializing in React and TypeScript,
-            passionate about building robust and scalable web solutions. My
-            focus is on creating clean, modular, and high-quality code, applying
-            best practices at every stage of the development lifecycle.
+            {copy.intro}
           </p>
         </motion.div>
 
@@ -55,29 +39,11 @@ export function About() {
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.2, ease: "easeInOut" }}
           >
-            <h3 className="text-2xl font-semibold mb-6">My story</h3>
+            <h3 className="text-2xl font-semibold mb-6">{copy.storyTitle}</h3>
             <div className="space-y-4 text-muted-foreground">
-              <p>
-                I've always been super curious about how tech works. I started
-                out building simple websites, but soon found my real passion was
-                full-stack development, creating robust, real-world solutions.
-                That's why I specialize in React and TypeScript; they're the
-                tools that help me build things efficiently.
-              </p>
-              <p>
-                Working on a bunch of different projects, from freelance gigs to
-                a bootcamp team, taught me a lot. I learned that teamwork is
-                key, and I got used to working in agile environments. I'm all
-                about writing clean, modular code that's easy to scale and
-                maintain, and I stick to best practices in everything I do.
-              </p>
-              <p>
-                Today, I'm all about continuous learning and using the best
-                tools out there. I see AI as a partner, not a replacement, that
-                helps me optimize my workflow so I can focus on the cool,
-                complex stuff. My ultimate goal is to team up with people who
-                have big ideas to make a real, lasting impact.
-              </p>
+              {copy.story.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
             </div>
           </motion.div>
 

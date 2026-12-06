@@ -16,18 +16,24 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
 import { motion } from "motion/react";
+import { useLanguage } from "@/contexts/language-context";
+import { CONTACT_EMAIL, buildInquiryMailto } from "@/lib/contact";
+import type { ContactStatus } from "@/lib/i18n/dictionaries/contact";
 
 export function Contact() {
+  const { t } = useLanguage();
+  const copy = t.contact;
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
   });
-  const [status, setStatus] = useState("");
+  // Store a status key (not text) so the message follows language changes.
+  const [status, setStatus] = useState<ContactStatus | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setStatus("Sending...");
+    setStatus("sending");
 
     try {
       const response = await fetch("/api/contact", {
@@ -39,17 +45,16 @@ export function Contact() {
       });
 
       if (response.ok) {
-        setStatus("Message sent successfully!");
+        setStatus("success");
         setFormData({ name: "", email: "", message: "" });
       } else {
-        setStatus("Error sending message.");
+        setStatus("error");
         console.error("Error response:", response.statusText);
       }
     } catch (error) {
-      setStatus("Internal error sending message.");
+      setStatus("networkError");
       console.error("Error:", error);
     }
-    console.log("Formulario enviado:", formData);
   };
 
   const handleChange = (
@@ -64,20 +69,20 @@ export function Contact() {
   const contactInfo = [
     {
       icon: Mail,
-      title: "Email",
-      value: "francopaganoni.fullstack@gmail.com",
-      href: "mailto:francopaganoni.fullstack@gmail.com?subject=Professional Inquiry&body=Hello, I would like to contact you about...",
+      title: copy.info.email,
+      value: CONTACT_EMAIL,
+      href: buildInquiryMailto(t.hero.emailSubject, t.hero.emailBody),
     },
     {
       icon: Phone,
-      title: "Phone",
+      title: copy.info.phone,
       value: "(+39) 351-379-3387",
       href: "tel:+393513793387",
     },
     {
       icon: MapPin,
-      title: "Location",
-      value: "Ans, Belgium ",
+      title: copy.info.location,
+      value: copy.info.locationValue,
       href: "https://maps.google.com/?q=Ans, Belgium",
     },
   ];
@@ -91,10 +96,9 @@ export function Contact() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Contact</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">{copy.title}</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            ¿Do you have a project in mind? I'd love to hear about it. Contact
-            me and let's work together.
+            {copy.subtitle}
           </p>
         </motion.div>
 
@@ -106,7 +110,7 @@ export function Contact() {
               transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
               className="text-2xl font-semibold mb-6"
             >
-              Contact Information
+              {copy.infoTitle}
             </motion.h3>
             <motion.div
               initial={{ opacity: 0, transform: "translateX(-100px)" }}
@@ -140,12 +144,11 @@ export function Contact() {
               transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
               className="mt-8"
             >
-              <h4 className="font-medium mb-4">¿Why work with me?</h4>
+              <h4 className="font-medium mb-4">{copy.whyTitle}</h4>
               <ul className="space-y-2 text-muted-foreground">
-                <li>• Clear and consistent communication</li>
-                <li>• On-time project delivery</li>
-                <li>• Clean and well-documented code</li>
-                <li>• Post-launch support</li>
+                {copy.whyItems.map((item) => (
+                  <li key={item}>• {item}</li>
+                ))}
               </ul>
             </motion.div>
           </div>
@@ -164,15 +167,13 @@ export function Contact() {
             }}
           >
             <CardHeader>
-              <CardTitle>Send me a message</CardTitle>
-              <CardDescription>
-                Fill out the form and I'll get back to you as soon as possible.
-              </CardDescription>
+              <CardTitle>{copy.formTitle}</CardTitle>
+              <CardDescription>{copy.formDescription}</CardDescription>
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="space-y-1">
-                  <Label htmlFor="name">Name</Label>
+                  <Label htmlFor="name">{copy.fields.name}</Label>
                   <Input
                     id="name"
                     name="name"
@@ -182,7 +183,7 @@ export function Contact() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <Label htmlFor="email">Email</Label>
+                  <Label htmlFor="email">{copy.fields.email}</Label>
                   <Input
                     id="email"
                     name="email"
@@ -193,7 +194,7 @@ export function Contact() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <Label htmlFor="message">Message</Label>
+                  <Label htmlFor="message">{copy.fields.message}</Label>
                   <Textarea
                     id="message"
                     name="message"
@@ -205,9 +206,13 @@ export function Contact() {
                 </div>
                 <Button type="submit" className="w-full gap-2 cursor-pointer">
                   <Send className="h-4 w-4" />
-                  Send Message
+                  {copy.submit}
                 </Button>
-                {status && <p className="text-center">{status}</p>}
+                {status && (
+                  <p className="text-center" role="status" aria-live="polite">
+                    {copy.status[status]}
+                  </p>
+                )}
               </form>
             </CardContent>
           </Card>

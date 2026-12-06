@@ -5,11 +5,15 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { motion } from "motion/react";
 
 import { SkillBar } from "./ui/skills-bar";
+import { useLanguage } from "@/contexts/language-context";
 
 export function Skills() {
+  const { t } = useLanguage();
+  const copy = t.skills;
+
   const skillCategories = [
     {
-      title: "Frontend",
+      title: copy.categories.frontend,
       skills: [
         { name: "React/Next.js", level: 80 },
         { name: "TypeScript", level: 75 },
@@ -18,7 +22,7 @@ export function Skills() {
       ],
     },
     {
-      title: "Backend",
+      title: copy.categories.backend,
       skills: [
         { name: "Node.js", level: 80 },
         { name: "Express", level: 75 },
@@ -27,11 +31,11 @@ export function Skills() {
       ],
     },
     {
-      title: "Tools & Others",
+      title: copy.categories.tools,
       skills: [
         { name: "Git/GitHub", level: 90 },
         { name: "Figma", level: 65 },
-        { name: "IA", level: 80 },
+        { name: copy.ai, level: 80 },
         { name: "Vercel/Render", level: 75 },
       ],
     },
@@ -46,10 +50,9 @@ export function Skills() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Skills</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">{copy.title}</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Technologies and tools that I master to create complete digital
-            solutions.
+            {copy.subtitle}
           </p>
         </motion.div>
 

@@ -46,9 +46,13 @@ interface ProjectCardProps {
     githubUrl: string;
   };
   index: number;
+  labels: {
+    live: string;
+    code: string;
+  };
 }
 
-function ProjectCard({ project, index }: ProjectCardProps) {
+function ProjectCard({ project, index, labels }: ProjectCardProps) {
   const cardRef = useRef<HTMLDivElement>(null);
 
   // useScroll para trackear el progreso del scroll de este elemento específico
@@ -118,7 +122,7 @@ function ProjectCard({ project, index }: ProjectCardProps) {
                 rel="noopener noreferrer"
               >
                 <ExternalLink className="h-4 w-4" />
-                See Project
+                {labels.live}
               </a>
             </Button>
             <Button
@@ -127,9 +131,13 @@ function ProjectCard({ project, index }: ProjectCardProps) {
               size="sm"
               className="gap-2 bg-transparent"
             >
-              <a href={project.githubUrl} target="_blank">
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaGithub className="h-4 w-4" />
-                Code
+                {labels.code}
               </a>
             </Button>
           </div>
